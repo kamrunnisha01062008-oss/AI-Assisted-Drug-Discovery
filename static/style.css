@@ -1,0 +1,244 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', Arial, sans-serif;
+    background: #071426;
+    color: #eaf2ff;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    padding: 55px 20px 45px;
+    background: linear-gradient(135deg, #102b50, #075985, #123b70);
+    border-bottom: 1px solid #28547c;
+}
+
+header h1 {
+    font-size: clamp(28px, 4vw, 43px);
+    margin: 0 0 14px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+header p {
+    color: #c5e7ff;
+    font-size: 16px;
+    margin: 0;
+}
+
+main {
+    max-width: 1150px;
+    margin: auto;
+    padding: 35px 22px 60px;
+}
+
+.welcome {
+    background: linear-gradient(120deg, #102b49, #12375a);
+    border: 1px solid #285477;
+    padding: 28px;
+    border-radius: 18px;
+    margin-bottom: 40px;
+}
+
+.welcome h2 {
+    margin-top: 0;
+    color: #7dd3fc;
+}
+
+.welcome p {
+    color: #c5d5e8;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+.section-title {
+    font-size: 23px;
+    margin-bottom: 22px;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+}
+
+.module {
+    display: block;
+    text-decoration: none;
+    color: #eaf2ff;
+    background: #10243d;
+    border: 1px solid #234466;
+    border-radius: 16px;
+    padding: 26px;
+    min-height: 225px;
+    transition: transform 0.25s ease, border-color 0.25s ease,
+                background 0.25s ease;
+}
+
+.module:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+    background: #153252;
+}
+
+.module span {
+    font-size: 34px;
+}
+
+.module h3 {
+    font-size: 19px;
+    margin: 17px 0 10px;
+    color: #7dd3fc;
+}
+
+.module p {
+    color: #b7c9dc;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.module b {
+    display: inline-block;
+    margin-top: 12px;
+    color: #38bdf8;
+    font-size: 13px;
+}
+
+.module small {
+    display: inline-block;
+    margin-top: 12px;
+    color: #86efac;
+}
+
+footer {
+    text-align: center;
+    padding: 25px 15px;
+    border-top: 1px solid #1d3855;
+    color: #91a8c1;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 40px 15px;
+    }
+
+    main {
+        padding: 25px 16px 40px;
+    }
+
+    .welcome {
+        padding: 22px;
+    }
+}
+
+
+.form-card {
+    background: #10243d;
+    border: 1px solid #285477;
+    border-radius: 18px;
+    padding: 30px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.form-card h2 {
+    color: #7dd3fc;
+}
+
+.form-description {
+    color: #a9bfd5;
+    margin-bottom: 25px;
+}
+
+form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.form-group {
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    color: #c9e4fa;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px;
+    background: #071a30;
+    color: white;
+    border: 1px solid #315675;
+    border-radius: 8px;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #38bdf8;
+}
+
+form button {
+    grid-column: 1 / -1;
+    padding: 15px;
+    background: linear-gradient(90deg, #0284c7, #2563eb);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+form button:hover {
+    opacity: 0.88;
+}
+
+.back-link {
+    text-align: center;
+    margin: 30px;
+}
+
+.back-link a {
+    color: #7dd3fc;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    form {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Dropdown and form improvements */
+.form-group select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #34465e;
+    border-radius: 8px;
+    background: #17263b;
+    color: #ffffff;
+    font-size: 15px;
+    margin-top: 8px;
+}
+
+.form-group select:focus,
+.form-group input:focus {
+    outline: 2px solid #22d3ee;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}

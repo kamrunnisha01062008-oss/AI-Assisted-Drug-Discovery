@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Genomic Classification | AI Drug Discovery</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+
+<header>
+    <h1>🧬 Genomic Cancer Classification</h1>
+    <p>AI-powered gene expression analysis</p>
+</header>
+
+<main>
+    <section class="welcome">
+        <h2>Explore Genomic Data</h2>
+        <p>Upload a gene expression CSV file to predict its cancer classification using our trained machine learning model.</p>
+    </section>
+
+    <section class="form-card">
+        <h2>Upload Gene Expression Data</h2>
+        <p class="form-description">
+            Select a CSV file containing the required gene expression features.
+        </p>
+
+        <form method="POST" action="/predict_genomic" enctype="multipart/form-data">
+
+            <div class="form-group full-width">
+                <label>Select CSV File</label>
+                <input type="file" name="file" accept=".csv" required>
+            </div>
+
+            <button type="submit">Predict Cancer Type →</button>
+        </form>
+    </section>
+
+    <p class="back-link"><a href="/">← Back to Dashboard</a></p>
+</main>
+
+<footer>
+    <p>AI-Assisted Drug Discovery | Academic Research Prototype</p>
+</footer>
+
+</body>
+</html>

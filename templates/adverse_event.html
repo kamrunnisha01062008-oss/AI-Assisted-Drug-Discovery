@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Adverse Event Analysis | AI Drug Discovery</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+
+<header>
+    <h1>🩺 Adverse Event Severity Prediction</h1>
+    <p>AI-powered clinical safety analysis</p>
+</header>
+
+<main>
+    <section class="welcome">
+        <h2>Analyze Adverse Events</h2>
+        <p>Enter the adverse event details to estimate its severity using our trained machine learning model.</p>
+    </section>
+
+    <section class="form-card">
+        <h2>Clinical Event Information</h2>
+        <p class="form-description">Complete the following three fields.</p>
+
+        <form method="POST" action="/predict_adverse_event">
+
+            <div class="form-group full-width">
+                <label>Adverse Event</label>
+                <select name="AE_TERM" required>
+                    <option value="Alopecia">Alopecia</option>
+                    <option value="Anemia">Anemia</option>
+                    <option value="Constipation">Constipation</option>
+                    <option value="Decreased Appetite">Decreased Appetite</option>
+                    <option value="Diarrhea">Diarrhea</option>
+                    <option value="Fatigue">Fatigue</option>
+                    <option value="Hypertension">Hypertension</option>
+                    <option value="Injection Site Reaction">Injection Site Reaction</option>
+                    <option value="Nausea">Nausea</option>
+                    <option value="Neutropenia">Neutropenia</option>
+                    <option value="Peripheral Neuropathy">Peripheral Neuropathy</option>
+                    <option value="Pyrexia">Pyrexia</option>
+                    <option value="Stomatitis">Stomatitis</option>
+                    <option value="Thrombocytopenia">Thrombocytopenia</option>
+                    <option value="Vomiting">Vomiting</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Serious Flag</label>
+                <select name="SERIOUS_FLAG" required>
+                    <option value="N">No</option>
+                    <option value="Y">Yes</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Related to Treatment</label>
+                <select name="RELATED_TO_TREATMENT" required>
+                    <option value="N">No</option>
+                    <option value="Y">Yes</option>
+                </select>
+            </div>
+
+            <button type="submit">Predict Event Severity →</button>
+        </form>
+    </section>
+
+    <p class="back-link"><a href="/">← Back to Dashboard</a></p>
+</main>
+
+<footer>
+    <p>AI-Assisted Drug Discovery | Academic Research Prototype</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Drug Activity Prediction | AI Drug Discovery</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+
+<header>
+    <h1>💊 Drug Activity Prediction</h1>
+    <p>AI-powered chemical compound activity analysis</p>
+</header>
+
+<main>
+    <section class="welcome">
+        <h2>Predict Drug Activity</h2>
+        <p>Enter the molecular and protein properties below to predict whether a compound is active or inactive.</p>
+    </section>
+
+    <section class="form-card">
+        <h2>Compound Properties</h2>
+        <p class="form-description">Enter all 13 chemical and protein features.</p>
+
+        <form method="POST" action="/predict_chemical">
+            {% for field, value in {
+                "molecular_weight": 436.5691,
+                "logp": 2.8221,
+                "h_bond_donors": 3,
+                "h_bond_acceptors": 5,
+                "rotatable_bonds": 6,
+                "polar_surface_area": 74.5096,
+                "compound_clogp": 3.2694,
+                "protein_length": 917,
+                "protein_pi": 6.7259,
+                "hydrophobicity": 0.8312,
+                "binding_site_size": 13.9822,
+                "mw_ratio": 0.4761,
+                "logp_pi_interaction": 18.9811
+            }.items() %}
+                <div class="form-group">
+                    <label>{{ field.replace("_", " ").title() }}</label>
+                    <input type="number" step="any" name="{{ field }}" value="{{ value }}" required>
+                </div>
+            {% endfor %}
+
+            <button type="submit">Predict Drug Activity →</button>
+        </form>
+    </section>
+
+    <p class="back-link"><a href="/">← Back to Dashboard</a></p>
+</main>
+
+<footer>
+    <p>AI-Assisted Drug Discovery | Academic Research Prototype</p>
+</footer>
+
+</body>
+</html>
