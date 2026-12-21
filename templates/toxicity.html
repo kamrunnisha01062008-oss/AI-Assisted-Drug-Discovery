@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Toxicity Prediction</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+    <header>
+        <h1>⚗️ Toxicity Prediction</h1>
+        <p>AI-Assisted Chemical Toxicity Screening</p>
+    </header>
+
+    <main>
+        <div class="form-card">
+            <h2>Predict NR-AhR Activity</h2>
+            <p class="form-description">
+                Enter a valid SMILES chemical structure to predict
+                its NR-AhR assay activity.
+            </p>
+
+            <form method="POST" action="/toxicity">
+                <div class="form-group full-width">
+                    <label>SMILES Chemical Structure:</label>
+                    <input type="text" name="smiles"
+                           placeholder="Enter SMILES, e.g. CCO"
+                           required>
+                </div>
+
+                <button type="submit">Predict Toxicity</button>
+            </form>
+
+            {% if prediction %}
+                <h3>Prediction: {{ prediction }}</h3>
+                <p>This result represents the NR-AhR assay endpoint,
+                not a complete assessment of human toxicity.</p>
+            {% endif %}
+
+            {% if error %}
+                <p>{{ error }}</p>
+            {% endif %}
+        </div>
+
+        <div class="back-link">
+            <a href="/">← Back to Dashboard</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>AI-Assisted Drug Discovery | Academic Research Prototype</p>
+    </footer>
+</body>
+</html>

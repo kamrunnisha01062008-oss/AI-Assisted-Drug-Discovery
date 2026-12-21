@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Molecular Docking Analysis</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+    <header>
+        <h1>🔬 Molecular Docking Analysis</h1>
+        <p>Computational Drug–Target Interaction Analysis</p>
+    </header>
+
+    <main>
+        <div class="form-card">
+            <h2>EGFR – Erlotinib Docking Results</h2>
+
+            <p class="form-description">
+                Molecular docking was performed using AutoDock Vina 1.2.7.
+                The results below show the predicted binding poses.
+            </p>
+
+            <h3>Docking Summary</h3>
+            <p><b>Target Protein:</b> EGFR</p>
+            <p><b>Drug Ligand:</b> Erlotinib</p>
+            <p><b>Software:</b> AutoDock Vina 1.2.7</p>
+            <p><b>Best Binding Affinity:</b> -7.362 kcal/mol</p>
+            <p><b>Number of Docking Poses:</b> 9</p>
+
+            <h3>Binding Affinity Results</h3>
+
+            <table style="width:100%; text-align:left; border-spacing:0 10px;">
+                <tr>
+                    <th>Pose</th>
+                    <th>Binding Affinity (kcal/mol)</th>
+                </tr>
+                {% for pose, score in poses %}
+                <tr>
+                    <td>{{ pose }}</td>
+                    <td>{{ score }}</td>
+                </tr>
+                {% endfor %}
+            </table>
+
+            <p class="form-description">
+                More negative binding affinity values indicate more
+                favorable predicted binding under the docking model.
+                These computational estimates do not establish
+                experimental binding or drug effectiveness.
+            </p>
+        </div>
+
+        <div class="back-link">
+            <a href="/">← Back to Dashboard</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>AI-Assisted Drug Discovery | Academic Research Prototype</p>
+    </footer>
+</body>
+</html>

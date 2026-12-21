@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clinical Trial Analysis</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+    <header>
+        <h1>📊 Clinical Trial Analysis</h1>
+        <p>Survival Analysis and Treatment Group Comparison</p>
+    </header>
+
+    <main>
+        <div class="form-card">
+            <h2>Clinical Trial Summary</h2>
+
+            <p class="form-description">
+                Comparison of overall survival outcomes between
+                treatment groups ARM A and ARM B.
+            </p>
+
+            <table style="width:100%; text-align:left; border-spacing:0 12px;">
+                <tr>
+                    <th>Measure</th>
+                    <th>ARM A</th>
+                    <th>ARM B</th>
+                </tr>
+                <tr>
+                    <td>Total Patients</td>
+                    <td>250</td>
+                    <td>250</td>
+                </tr>
+                <tr>
+                    <td>Average OS (Days)</td>
+                    <td>367.272</td>
+                    <td>299.808</td>
+                </tr>
+                <tr>
+                    <td>Median OS (Days)</td>
+                    <td>308.5</td>
+                    <td>240</td>
+                </tr>
+                <tr>
+                    <td>Events</td>
+                    <td>118</td>
+                    <td>139</td>
+                </tr>
+            </table>
+
+            <h2>Log-Rank Test Results</h2>
+
+            <p><b>Test Statistic:</b> 8.6589</p>
+            <p><b>P-value:</b> 0.0032546</p>
+            <p><b>Result:</b> Statistically significant difference</p>
+
+            <p class="form-description">
+                Since the p-value is below 0.05, the analysis indicates
+                a statistically significant difference between the
+                survival curves of the two groups.
+            </p>
+
+            <p>
+                <b>Important:</b> This analysis uses synthetic clinical
+                trial data and does not establish real-world treatment
+                effectiveness or causation.
+            </p>
+        </div>
+
+        <div class="back-link">
+            <a href="/">← Back to Dashboard</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>AI-Assisted Drug Discovery | Academic Research Prototype</p>
+    </footer>
+</body>
+</html>
